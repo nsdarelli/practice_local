@@ -59,6 +59,6 @@ def duplicates(lst):
         else:
             seen.add(num)
 
-    return dups
+    return list(dups)
 
 print(duplicates([1,1,2,3,3,4,4,5]))
