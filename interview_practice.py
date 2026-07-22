@@ -32,3 +32,33 @@ def count_vc(s):
     return v_count, c_count
 
 print(count_vc("Artificial Intelligence!!"))
+
+#count char frequency
+def frequency(s):
+    frq = {}
+
+    for ch in s:
+        if ch.isalpha():
+            frq[ch] = frq.get(ch, 0) + 1
+    #return frq
+    #return top 2nd value
+    sorted_values = sorted(frq.items(), key=lambda x:x[1], reverse=True)[1]
+
+    return sorted_values
+
+print(frequency("Machine Learning!"))
+
+#find duplicates
+def duplicates(lst):
+    seen = set()
+    dups = set()
+
+    for num in lst:
+        if num in seen:
+            dups.add(num)
+        else:
+            seen.add(num)
+
+    return dups
+
+print(duplicates([1,1,2,3,3,4,4,5]))
