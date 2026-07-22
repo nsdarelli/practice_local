@@ -62,3 +62,16 @@ def duplicates(lst):
     return list(dups)
 
 print(duplicates([1,1,2,3,3,4,4,5]))
+
+#first unique character
+from collections import Counter
+def first_unique(s):
+    counter = Counter(s)
+
+    for ch in s:
+        if counter[ch] == 1:
+            return ch
+        
+    return None
+
+print(first_unique("aabbcde"))
